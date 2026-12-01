@@ -1,0 +1,210 @@
+{
+  "lang": "es",
+  "locale": "es_ES",
+  "ogLocale": "es_ES",
+  "pathPrefix": "../",
+  "countryName": "España",
+  "brand_sub": "Centre de massatge · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "El salón",
+    "s2": "Servicios",
+    "s3": "La visita",
+    "s4": "Cuidado",
+    "s5": "Opiniones",
+    "contact": "Contacto",
+    "skip": "Ve al contenido principal",
+    "label": "Navegación principal"
+  },
+  "hero": {
+    "eyebrow": "Carrer d'Olèrdola, 37 · Vilanova i la Geltrú",
+    "title": "Reflexología _m.sanmartin, centre de massatge a Vilanova",
+    "subtitle": "Reflexología _m.sanmartin és centre de massatge a Carrer d'Olèrdola, 37, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "ctaPrimary": "Pedir cita",
+    "ctaSecondary": "Cómo llegar",
+    "fact1": "Centre de massatge a Vilanova i la Geltrú",
+    "fact2": "Atenció directa",
+    "fact3": "Telèfon de contacte",
+    "viewOnGoogle": "Ver la ficha en Google",
+    "photoAlt": "Interior de centre de massatge Reflexología _m.sanmartin",
+    "photoCredit": "Foto"
+  },
+  "about": {
+    "eyebrow": "La tienda",
+    "title": "Masaje terapéutico, con manos que saben",
+    "lead": "Sesiones que empiezan escuchando qué te pasa y acaban con el cuerpo más libre y una explicación de qué hacer en casa.",
+    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
+    "body2": "Els clients en destaquen el tracte i la claredat. Reflexología _m.sanmartin treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
+    "fact1Label": "On som",
+    "fact1Value": "Carrer d'Olèrdola",
+    "fact2Label": "Servei",
+    "fact2Value": "A Vilanova i la comarca",
+    "fact3Label": "Contacte",
+    "fact3Value": "Directe",
+    "fact4Label": "Feina",
+    "fact4Value": "Amb pressupost previ"
+  },
+  "features": {
+    "eyebrow": "Servicios",
+    "title": "Qué se hace",
+    "lead": "Estos son los servicios habituales. Si lo que necesitas no está, pregúntalo.",
+    "items": {
+      "p1": {
+        "title": "Masaje terapéutico",
+        "text": "Para contracturas, cervicales y dolores musculares."
+      },
+      "p2": {
+        "title": "Masaje relajante",
+        "text": "Para desconectar y bajar el ritmo."
+      },
+      "p3": {
+        "title": "Espalda y cervicales",
+        "text": "El trabajo más pedido por quien pasa horas sentado."
+      },
+      "p4": {
+        "title": "Sesiones puntuales",
+        "text": "Para un momento concreto, sin compromiso a largo plazo."
+      },
+      "p5": {
+        "title": "Seguimiento",
+        "text": "Para quien necesita volver cada cierto tiempo."
+      },
+      "p6": {
+        "title": "Consejos en casa",
+        "text": "Qué hacer entre sesión y sesión."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "La visita",
+    "title": "Cómo es venir aquí",
+    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "note": "Si tienes que cambiar la hora, avisa con margen: el tiempo de tu cita es el de otra persona.",
+    "items": {
+      "s1": {
+        "title": "Pides hora",
+        "text": "Por teléfono o pasando por el salón, con el servicio que quieres hacerte."
+      },
+      "s2": {
+        "title": "Se habla",
+        "text": "Qué quieres, qué se puede hacer y cuánto tiempo necesita, antes de empezar."
+      },
+      "s3": {
+        "title": "Se trabaja",
+        "text": "Con el tiempo reservado y sin prisas."
+      },
+      "s4": {
+        "title": "Sales con el cómo",
+        "text": "Cómo mantenerlo en casa y cuándo volver."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Cuidado e higiene",
+    "title": "El criteri és el servei",
+    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "note": "Si tienes una lesión diagnosticada, trae el informe: ayuda a adaptar el masaje.",
+    "chip1": "Atenció directa",
+    "chip2": "Pressupost clar",
+    "chip3": "Feina acabada",
+    "chip4": "Seguiment"
+  },
+  "reviews": {
+    "eyebrow": "Opiniones",
+    "title": "Lo que dicen los clientes",
+    "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
+    "starsLabel": "{n} de 5 estrellas",
+    "reviewsWord": "opiniones",
+    "onGoogle": "en Google",
+    "readAll": "Leer todas las opiniones",
+    "items": {
+      "r1": {
+        "text": "I've been to many massage parlors, but I haven't found anyone like this girl. The best hands I've ever experienced.",
+        "author": "Isabel Redondo Fernández",
+        "meta": "3 years ago",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "Highly recommended! The professionalism and service are unbeatable.",
+        "author": "NURIA MILENA",
+        "meta": "3 years ago",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "She's an excellent professional. She has magic hands. My back was in terrible pain and I left feeling like new. She also radiates positive energy.",
+        "author": "Ana Dianaz",
+        "meta": "5 years ago",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Pedir cita",
+    "lead": "El teléfono es la vía más rápida para encontrar hora. Si prefieres pasarte, el salón está cerca.",
+    "addressLabel": "Dirección",
+    "phoneNote": "Llamada directa al salón.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Ficha en Google",
+    "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
+    "mapLoad": "Cargar el mapa",
+    "mapTitle": "Mapa con la ubicación del salón",
+    "ctaCall": "Llamar a la tienda",
+    "ctaDirections": "Indicaciones",
+    "whatsappCta": "Escribir por WhatsApp"
+  },
+  "footer": {
+    "tagline": "Centre de massatge a Carrer d'Olèrdola, 37, Vilanova i la Geltrú.",
+    "navTitle": "Secciones",
+    "contactTitle": "Contacto",
+    "legalTitle": "Información",
+    "siteLink": "Ficha en Google",
+    "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
+  },
+  "meta": {
+    "title": "Reflexología _m.sanmartin · Reflexología _m.sanmartin, centre de massatge a Vilanova · Vilanova i la Geltrú",
+    "description": "Centre de massatge a Carrer d'Olèrdola, 37, Vilanova i la Geltrú. Reflexología _m.sanmartin, amb atenció directa i telèfon de contacte.",
+    "ogAlt": "Reflexología _m.sanmartin, centre de massatge a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Centre de massatge · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Aceptar",
+    "reject": "Solo esenciales",
+    "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
+  },
+  "a11y": {
+    "langSwitch": "Cambio de idioma",
+    "menuToggle": "Abre el menú"
+  },
+  "offer": {
+    "kicker": "La hemos hecho para tu negocio",
+    "title": "Solo tienes que decidir si la quieres.",
+    "lead": "",
+    "priceWasLabel": "Hacerla desde cero",
+    "priceWas": "800 – 1.800 € + mantenimiento",
+    "priceNowLabel": "Con nosotros",
+    "priceNow": "120 €",
+    "priceNowNote": "al año + IVA",
+    "priceEquiv": "Son 10 € al mes, todo incluido.",
+    "features": [
+      "Tres idiomas: catalán, castellano e inglés",
+      "Preparada para Google y para los asistentes de IA",
+      "Tus opiniones reales de Google, ya incluidas",
+      "Hecha para el móvil, la tableta y el ordenador"
+    ],
+    "until": "En línea hasta el",
+    "days": "Quedan {n} días",
+    "cta": "Me la quedo",
+    "ctaPhone": "Llama y quédate con ella",
+    "ctaMail": "Escríbenos y quédate con ella",
+    "contact": "Habla con alguien del equipo",
+    "call": "Llámanos",
+    "close": "Cerrar",
+    "pill": "¿Qué pasa con esta web?",
+    "foot": "Pago seguro. {terms}. Si no la quieres, la retiramos al acabar el periodo sin coste.",
+    "termsLabel": "Condiciones",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}
