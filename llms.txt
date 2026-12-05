@@ -1,6 +1,6 @@
 # Reflexología _m.sanmartin
 
-> Centre de massatge a Carrer d'Olèrdola, 37, Vilanova i la Geltrú. Reflexología _m.sanmartin, amb atenció directa i telèfon de contacte.
+> Centre de massatge a Carrer d'Olèrdola, 37, , Vilanova i la Geltrú. Reflexología _m.sanmartin, amb atenció directa i telèfon de contacte.
 
 Centre de massatge · Vilanova i la Geltrú.
 
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://reflexologiamsanmartin.vilanovailageltru.info/) — default
-- [Español](https://reflexologiamsanmartin.vilanovailageltru.info/es/)
-- [English](https://reflexologiamsanmartin.vilanovailageltru.info/en/)
+- [Català](https://reflexologia-m-sanmartin.vilanovailageltru.info/) — default
+- [Español](https://reflexologia-m-sanmartin.vilanovailageltru.info/es/)
+- [English](https://reflexologia-m-sanmartin.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://reflexologiamsanmartin.vilanovailageltru.info
-- Sitemap: https://reflexologiamsanmartin.vilanovailageltru.info/sitemap.xml
+- Home: https://reflexologia-m-sanmartin.vilanovailageltru.info
+- Sitemap: https://reflexologia-m-sanmartin.vilanovailageltru.info/sitemap.xml

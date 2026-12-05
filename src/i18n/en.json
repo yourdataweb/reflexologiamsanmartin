@@ -4,7 +4,7 @@
   "ogLocale": "en_GB",
   "pathPrefix": "../",
   "countryName": "Spain",
-  "brand_sub": "Centre de massatge · Vilanova i la Geltrú",
+  "brand_sub": "Massage studio · Vilanova i la Geltrú",
   "nav": {
     "s1": "The salon",
     "s2": "Services",
@@ -17,31 +17,31 @@
   },
   "hero": {
     "eyebrow": "Carrer d'Olèrdola, 37 · Vilanova i la Geltrú",
-    "title": "Reflexología _m.sanmartin, centre de massatge a Vilanova",
-    "subtitle": "Reflexología _m.sanmartin és centre de massatge a Carrer d'Olèrdola, 37, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "title": "Reflexología _m.sanmartin, massage studio in Vilanova",
+    "subtitle": "Reflexología _m.sanmartin is a massage studio at Carrer d'Olèrdola, 37, , in Vilanova i la Geltrú. Direct service, no middlemen.",
     "ctaPrimary": "Book an appointment",
     "ctaSecondary": "Get directions",
-    "fact1": "Centre de massatge a Vilanova i la Geltrú",
-    "fact2": "Atenció directa",
-    "fact3": "Telèfon de contacte",
+    "fact1": "Massage studio in Vilanova i la Geltrú",
+    "fact2": "Direct service",
+    "fact3": "Contact phone",
     "viewOnGoogle": "See the Google listing",
-    "photoAlt": "Interior de centre de massatge Reflexología _m.sanmartin",
+    "photoAlt": "Inside Reflexología _m.sanmartin",
     "photoCredit": "Photo"
   },
   "about": {
     "eyebrow": "The shop",
     "title": "Therapeutic massage, from hands that know",
     "lead": "Sessions that start by listening to what is wrong and end with a looser body and an explanation of what to do at home.",
-    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
-    "body2": "Els clients en destaquen el tracte i la claredat. Reflexología _m.sanmartin treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
-    "fact1Label": "On som",
+    "body1": "What is done here is done with the person who needs it in front of you: we listen to what is needed, say what can be done and work at the pace each case requires.",
+    "body2": "Customers single out the service and the clarity. Reflexología _m.sanmartin works in Vilanova i la Geltrú and across the Garraf region.",
+    "fact1Label": "Where we are",
     "fact1Value": "Carrer d'Olèrdola",
-    "fact2Label": "Servei",
-    "fact2Value": "A Vilanova i la comarca",
-    "fact3Label": "Contacte",
-    "fact3Value": "Directe",
-    "fact4Label": "Feina",
-    "fact4Value": "Amb pressupost previ",
+    "fact2Label": "Service",
+    "fact2Value": "In Vilanova and the region",
+    "fact3Label": "Contact",
+    "fact3Value": "Direct",
+    "fact4Label": "Work",
+    "fact4Value": "With a quote upfront",
     "illustrationAlt": "Illustration of a salon corner with mirror, chair and shelves"
   },
   "features": {
@@ -78,7 +78,7 @@
   "menu": {
     "eyebrow": "Your visit",
     "title": "What coming in is like",
-    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "lead": "Call, explain what is needed and agree when it happens.",
     "note": "If you need to move your slot, give as much notice as you can: your appointment time is someone else's.",
     "items": {
       "s1": {
@@ -101,13 +101,13 @@
   },
   "aside": {
     "eyebrow": "Care and hygiene",
-    "title": "El criteri és el servei",
-    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "title": "Judgement is the service",
+    "text": "The difference between service and good service is judgement: knowing what suits each case and saying it plainly, without selling more than is needed.",
     "note": "If you have a diagnosed injury, bring the report: it helps adapt the massage.",
-    "chip1": "Atenció directa",
-    "chip2": "Pressupost clar",
-    "chip3": "Feina acabada",
-    "chip4": "Seguiment"
+    "chip1": "Direct service",
+    "chip2": "Clear quote",
+    "chip3": "Finished work",
+    "chip4": "Follow-up"
   },
   "reviews": {
     "eyebrow": "Reviews",
@@ -154,7 +154,7 @@
     "whatsappCta": "Message on WhatsApp"
   },
   "footer": {
-    "tagline": "Centre de massatge a Carrer d'Olèrdola, 37, Vilanova i la Geltrú.",
+    "tagline": "Massage studio at Carrer d'Olèrdola, 37, , Vilanova i la Geltrú.",
     "navTitle": "Sections",
     "contactTitle": "Contact",
     "legalTitle": "Information",
@@ -162,12 +162,12 @@
     "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
   },
   "meta": {
-    "title": "Reflexología _m.sanmartin · Reflexología _m.sanmartin, centre de massatge a Vilanova · Vilanova i la Geltrú",
-    "description": "Centre de massatge a Carrer d'Olèrdola, 37, Vilanova i la Geltrú. Reflexología _m.sanmartin, amb atenció directa i telèfon de contacte.",
-    "ogAlt": "Reflexología _m.sanmartin, centre de massatge a Vilanova i la Geltrú"
+    "title": "Reflexología _m.sanmartin · Reflexología _m.sanmartin, massage studio in Vilanova · Vilanova i la Geltrú",
+    "description": "Massage studio at Carrer d'Olèrdola, 37, , Vilanova i la Geltrú. Reflexología _m.sanmartin, with direct service and a contact phone.",
+    "ogAlt": "Reflexología _m.sanmartin, massage studio in Vilanova i la Geltrú"
   },
   "brand": {
-    "sub": "Centre de massatge · Vilanova i la Geltrú"
+    "sub": "Massage studio · Vilanova i la Geltrú"
   },
   "cookies": {
     "policy": "Cookies",
@@ -188,7 +188,7 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
+    "priceEquiv": "",
     "features": [
       "Three languages: Catalan, Spanish and English",
       "Ready for Google and for AI assistants",
@@ -206,6 +206,6 @@
     "pill": "What is this website?",
     "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

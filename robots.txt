@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://reflexologiamsanmartin.vilanovailageltru.info/sitemap.xml
+Sitemap: https://reflexologia-m-sanmartin.vilanovailageltru.info/sitemap.xml
